@@ -1,0 +1,6 @@
+# Ignore the specific binary file
+wayland_shm
+
+# Optional: Ignore other common build artifacts
+*.o
+*.so
